@@ -5,7 +5,7 @@ pubDate: '2026-12-31'
 heroImage: /images/blog/2026/12/mis-cinco-propositos-para-2027/hero.png
 author: Asdrúbal Chirinos
 featured: false
-draft: true
+draft: false
 kind: short
 tags: ['desarrollo', 'emprendimiento', 'motivacion']
 slug: mis-cinco-propositos-para-2027
