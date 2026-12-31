@@ -15,6 +15,8 @@ No suelo pensar que cambiar de año cambie las cosas por sí solas. Pero sí me 
 
 Estos son mis cinco propósitos para 2027:
 
+---
+
 **1. Cuidar mi salud.**  
 Mantener mis caminatas, atender mis controles médicos y aprender a respetar los momentos de descanso. Después de todo lo vivido, no quiero dar por sentado algo tan importante.
 
